@@ -1,0 +1,6 @@
+{
+  "name": "Creative Companion AI",
+  "description": "A sophisticated AI-powered workspace for text generation and creative exploration, powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
